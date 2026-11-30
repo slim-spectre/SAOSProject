@@ -1,0 +1,11 @@
+Downloading important libraries
+
+dotnet --version
+10.0.102
+
+docker --version
+Docker version 28.5.2, build ecc6942
+
+py --version
+Python 3.14.2
+
