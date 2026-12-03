@@ -1,0 +1,19 @@
+# models and data (anchored to the repo root, so tests/data/ stays in git)
+*.onnx
+/models/
+/data/
+/bench/sets/
+# python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# dotnet
+bin/
+obj/
+# runtime
+*.db
+*.db-shm
+*.db-wal
+# secrets
+kaggle.json
+.env
